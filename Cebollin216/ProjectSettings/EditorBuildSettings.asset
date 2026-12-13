@@ -5,9 +5,18 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/OutdoorsScene.unity
     guid: 8124e5870f4fd4c779e7a5f994e84ad1
+  - enabled: 1
+    path: Assets/_Scenes/MainMenu.unity
+    guid: 2c35567d16299a940b0cce3ca9ca855d
+  - enabled: 1
+    path: Assets/_Scenes/Level_01.unity
+    guid: 7e0359a5f54446e4e9a8f0c9cd5ee820
+  - enabled: 1
+    path: Assets/_Scenes/Level_02.unity
+    guid: 25dd8263b8dbf1746b4ca4a04ead6628
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 91212f25fd65f4d4783be915cfb6d4ae, type: 3}
